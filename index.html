@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>단어숲</title>
+<meta name="description" content="단어를 익히며 블록 친구를 키우고 방을 꾸미는 수능 영어 단어 게임">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1a3d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="단어숲">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="home">
+  <canvas id="room" role="img" aria-label="캐릭터가 사는 방. 바닥을 누르면 걸어가고, 캐릭터를 누르면 배운 단어를 말해요."></canvas>
+  <div id="bubble" hidden></div>
+  <div id="credits" hidden></div>
+  <div class="top"><div id="stat"></div><div class="right"><button class="chip" id="place"></button><button class="ib" data-go="settings" data-i="gear" aria-label="설정"></button></div></div>
+  <div class="bottom">
+    <nav class="menu"><button data-go="edit" data-i="hammer">꾸미기</button><button data-go="closet" data-i="shirt">옷장</button><button data-go="wordbook" data-i="book">단어장</button><button data-go="album" data-i="photo">앨범</button><button data-go="karaoke" data-i="mic" id="sing" hidden>노래방</button></nav>
+    <div class="start"><div id="goal"></div><button class="btn gold" id="go"></button></div>
+  </div>
+  <div id="drawer" hidden><div class="tools"><div id="tools"></div><button class="btn gold" data-done>다 꾸몄어요</button></div><div id="tabs" class="tabs"></div><div id="goods"></div></div>
+</div>
+<div id="toast" role="status"></div>
+<script src="js/words.js"></script>
+<script src="data/all.js"></script>
+<script src="js/voxel.js"></script>
+<script src="js/items.js"></script>
+<script src="js/store.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/space.js"></script>
+<script src="js/room.js"></script>
+<script src="js/study.js"></script>
+<script src="js/record.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
