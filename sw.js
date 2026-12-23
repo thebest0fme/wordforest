@@ -1,5 +1,5 @@
 // 오프라인에서도 열리게 앱 파일을 저장해 둔다. 파일을 고치면 버전 숫자를 올린다.
-const APP = 'wordforest-app-80ff86fd31', PHOTO = 'wordforest-photo-1';
+const APP = 'wordforest-app-cfb0f5e3c4', PHOTO = 'wordforest-photo-1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/style.css', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
   ...['words', 'voxel', 'items', 'store', 'sound', 'space', 'room', 'study', 'record', 'app'].map(f => `js/${f}.js`), 'data/all.js'];
 self.addEventListener('install', e => e.waitUntil(caches.open(APP).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));

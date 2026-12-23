@@ -13,10 +13,10 @@ const Record = (() => {
   }
   function month() {
     const d = today(), [y, m] = ym, first = dayNo(y, m, 1), l = Array.from({ length: daysIn(y, m) }, (_, i) => first + i), now = date(d), last = y === now.getUTCFullYear() && m === now.getUTCMonth();
-    const cell = k => { const c = seen(k), lv = !c ? 0 : c < 15 ? 1 : c < 40 ? 2 : 3; return `<button data-day="${k}" class="lv${lv}${k === d ? ' now' : ''}" aria-pressed="${k === pick}" aria-label="${label(k)} ${c}개" ${k > d ? 'disabled' : ''}><b>${date(k).getUTCDate()}</b><span>${c || ''}</span></button>`; };
+    const cell = k => { const c = seen(k), lv = !c ? 0 : c < 15 ? 1 : c < 40 ? 2 : 3; return `<button data-day="${k}" class="lv${lv}${k === d ? ' now' : ''}" aria-pressed="${k === pick}" aria-label="${label(k)} ${c}개" ${k > d ? 'disabled' : ''}><b>${date(k).getUTCDate()}</b>${c ? `<span>${c}<small>개</small></span>` : ''}</button>`; };
     return `<div class="mhead"><button class="btn" data-mon="-1" aria-label="이전 달">‹</button><b>${y}년 ${m + 1}월</b><button class="btn" data-mon="1" aria-label="다음 달" ${last ? 'disabled' : ''}>›</button></div>
       <div class="dow" aria-hidden="true">${[...WD].map(x => `<span>${x}</span>`).join('')}</div><div class="days">${'<span></span>'.repeat(date(first).getUTCDay())}${l.map(cell).join('')}</div>
-      <p class="ko">이달에 ${l.filter(seen).length}일 학습했고, 단어를 모두 ${l.reduce((a, k) => a + seen(k), 0).toLocaleString()}번 봤어요. 칸의 숫자는 그날 본 단어 수예요.</p>`;
+      <p class="ko">이달에 ${l.filter(seen).length}일 학습했고, 단어를 모두 ${l.reduce((a, k) => a + seen(k), 0).toLocaleString()}번 봤어요. 색이 있는 칸의 '개'가 그날 본 단어 수예요.</p>`;
   }
   function day() {
     const l = S.log[pick], w = dayWords(pick), tags = a => `<p class="tags">${a.map(x => `<button class="tag" data-say="${x}"><b>${x}</b> ${esc(WORD[x].ko.split(/[,;]/)[0])}</button>`).join('')}</p>`;

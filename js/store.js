@@ -68,7 +68,8 @@ function startSession(extra) {
   save(); return S.ses;
 }
 function gain(n) { S.leaves += n; if (S.ses) S.ses.leaves += n; }
-function back(task, gap) { S.ses.q.splice(Math.min(gap, S.ses.q.length), 0, task); }
+// 틀린 문제는 이번 퀴즈가 끝나기 전에(다음 새 단어 묶음으로 넘어가기 전에) 다시 낸다
+function back(task) { const i = S.ses.q.findIndex(x => x.t === 'L'); S.ses.q.splice(i < 0 ? S.ses.q.length : i, 0, task); }
 
 // 플래시카드 평가: 0 몰랐어요, 1 헷갈려요, 2 알아요
 function rateCard(g) {
@@ -88,14 +89,14 @@ function answerQuiz(right, hinted) {
       const st = t.known && !t.miss && !hinted ? 2 : 1;
       if (!r) { S.w[t.w] = { s: st, d: d + INTERVAL[st], r: 1, x: t.miss || 0, t: d }; l.new++; l.nw.push(t.w); }
       gain(t.miss ? 1 : 2);
-    } else back({ ...t, miss: (t.miss || 0) + 1 }, 4);
+    } else back({ ...t, miss: (t.miss || 0) + 1 });
   } else if (t.t === 'R') {
     l.rev++; if (!l.rw.includes(t.w)) l.rw.push(t.w);
     if (right) {
       r.r++; if (!hinted) { r.s = Math.min(INTERVAL.length - 1, r.s + 1); if (r.s === MASTER) { out.master = 1; if (r.x >= 3 && !r.nova) { r.nova = 1; out.nova = 1; gain(30); } } }
       r.d = d + INTERVAL[r.s]; gain(2);
-    } else { r.x++; r.s = Math.max(1, r.s - 2); r.d = d + 1; back({ t: 'P', w: t.w }, 4); }
-  } else if (!right) back(t, 4);     // P: 틀린 복습 단어를 맞힐 때까지 한 번 더
+    } else { r.x++; r.s = Math.max(1, r.s - 2); r.d = d + 1; back({ t: 'P', w: t.w }); }
+  } else if (!right) back(t);     // P: 틀린 복습 단어를 맞힐 때까지 한 번 더
   S.best = Math.max(S.best, masteredCount());
   save(); return out;
 }
