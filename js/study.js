@@ -38,12 +38,13 @@ const Study = (() => {
     const x = WORD[t.w]; seen = 0;
     show(`<article class="card" tabindex="-1"><p class="kind">${t.seen ? '다시 한번' : `새 단어, ${LEVELS[x.lv]}`}</p><h1 lang="en">${x.w}</h1><p class="ipa">[${x.ipa}] ${sayBtn(x.w, '단어 발음 듣기')}</p>
       <div class="hint"><p class="lab">이 문장을 보고 뜻을 떠올려 보세요</p><p class="en" lang="en">${markWord(x.hint, x.w)} ${sayBtn(x.hint, '힌트 문장 듣기')}</p></div>
-      <div class="back" hidden><p class="mean"><span class="pos">${POS[x.pos]}</span>${esc(x.ko)}</p><div class="ex"><p class="en" lang="en">${markWord(x.ex, x.w)} ${sayBtn(x.ex, '예문 듣기')}</p><p class="ko">${esc(x.exKo)}</p></div></div></article>`, '<div class="acts"><button class="btn gold big" data-flip>뜻 보기</button></div>');
+      <div class="back" hidden><p class="mean"><span class="pos">${POS[x.pos]}</span>${esc(x.ko)}</p>${formsHtml(x.w)}<div class="ex"><p class="en" lang="en">${markWord(x.ex, x.w)} ${sayBtn(x.ex, '예문 듣기')}</p><p class="ko">${esc(x.exKo)}</p></div></div></article>`, '<div class="acts"><button class="btn gold big" data-flip>뜻 보기</button></div>');
     swipe($('.card')); if (S.set.auto) sound(() => speak(x.w));
   }
   function flip() {
     if (seen) return; seen = 1; $('.back').hidden = false; $('.card').classList.add('flipped');
     $('#foot').innerHTML = `<div class="acts"><button class="btn big" data-rate="0">몰랐어요<small>곧 다시 보여줘요</small></button><button class="btn big" data-rate="1">헷갈려요<small>한 번 더 볼게요</small></button><button class="btn gold big" data-rate="2">알아요<small>퀴즈로 확인해요</small></button></div>`;
+    const m = $('#card'), low = ($('.forms') || $('.mean')).getBoundingClientRect().bottom + 10 - m.getBoundingClientRect().bottom; if (low > 0) m.scrollTop += low;   // 작은 화면에서도 뜻과 변화형이 바로 보이게
   }
   function rate(g) { if (busy || !seen) return; busy = true; rateCard(g); if (g === 2) react('good', ''); next(); }
   function swipe(c) {
@@ -70,10 +71,10 @@ const Study = (() => {
       react('good', r.nova ? '초신성이다!' : r.master ? '이제 완전히 익혔어요!' : cb >= 5 && cb % 5 === 0 ? `${cb}개 연속 정답!` : pick(['좋아요!', '맞았어요!', '바로 그거예요!', '']));
       sound(() => { chime(cb % 5 === 0 ? [659, 784, 1047, 1319] : [784, 1047]); if (!talks) speak(x.w); }); if (r.nova) nova(next);
     } else {
-      $('.fb').innerHTML = `<div class="fix"><p><b lang="en">${x.w}</b> ${esc(x.ko)}</p><p class="en" lang="en">${markWord(x.ex, x.w)}</p><p class="ko">${esc(x.exKo)}</p><p class="picked">고른 답: <b lang="en">${o.w}</b> ${esc(o.ko)}</p></div>`;
+      $('.fb').innerHTML = `<div class="fix"><p><b lang="en">${x.w}</b> ${esc(x.ko)}</p>${formsHtml(x.w)}<p class="en" lang="en">${markWord(x.ex, x.w)}</p><p class="ko">${esc(x.exKo)}</p><p class="picked">고른 답: <b lang="en">${o.w}</b> ${esc(o.ko)}</p></div>`;
       $('#foot').insertAdjacentHTML('beforeend', '<div class="acts"><button class="btn gold big nextb" data-next><span>다음 문제</span><small>곧 자동으로 넘어가요</small></button></div>');
       timer = setTimeout(next, WAIT); $('.nextb').style.setProperty('--wait', WAIT + 'ms');   // 누르지 않아도 넘어간다
-      $('#card').scrollTop = $('#card').scrollHeight; react('sad', '끝나기 전에 다시 나와요'); sound(() => { chime([330, 262], .12); speak(x.w); });
+      $('#card').scrollTop += $('.fix').getBoundingClientRect().top - $('#card').getBoundingClientRect().top - 8; react('sad', '끝나기 전에 다시 나와요'); sound(() => { chime([330, 262], .12); speak(x.w); });
     }
   }
   // 풀이를 천천히 읽고 싶을 때: 카드를 누르면 자동으로 넘어가지 않는다

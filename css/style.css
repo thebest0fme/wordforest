@@ -124,6 +124,18 @@ a{color:inherit}
 .opt[lang]{font-size:23px}
 .opt.yes{background:var(--good);opacity:1}.opt.no{background:var(--bad);opacity:1}
 .fill u{text-decoration:none;border-bottom:3px solid #5a3fc0}
+/* 불규칙 변화형 */
+.forms{display:table;max-width:100%;margin:0 auto 12px;padding:7px 14px 9px;background:#ffe3c2;border:2px solid #d9762b;border-radius:6px;color:#4a2508;text-align:center}
+.card .forms>p,.forms>p{font-size:14px;font-weight:700;color:#8f3f08;margin:0 0 3px}
+.forms>div{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:0}
+.forms span{display:block}
+.forms small{display:block;font-size:12px;color:#7a4a22}
+.forms b,.fix .forms b,details .forms b{font-size:19px;line-height:1.25;font-weight:800;color:#4a2508;overflow-wrap:anywhere}
+.fix .forms{margin-top:6px}
+.fix .forms p:first-child{font-size:14px}
+details .forms{margin:6px 0 10px}
+@media (max-width:700px){.forms{padding:6px 8px 8px}.forms>div{flex-wrap:nowrap;gap:0 12px}.forms b,.fix .forms b,details .forms b{font-size:17px;overflow-wrap:normal}}
+@media (max-width:360px){.forms>div{gap:0 6px}.forms b,.fix .forms b,details .forms b{font-size:14px}}
 .fb{min-height:30px;margin-top:6px}
 .link{text-decoration:underline;text-underline-offset:4px;color:#5a3fc0;min-height:44px;padding:0 12px}
 .fix p:first-child{font-size:21px;font-weight:700}.fix b{color:#5a3fc0}.picked{font-size:14px;color:var(--bad);margin-top:6px}.picked b{color:inherit}

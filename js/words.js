@@ -5,10 +5,29 @@ const WORD = {};           // 단어로 바로 찾기
 const POS = { v: '동사', n: '명사', a: '형용사', ad: '부사' };
 
 const LEVELS = { 1: '필수', 2: '수능', 3: '고난도' };
+// 2024~2026년 수능·모의평가·학력평가 45회와 대조해 고친 목록 (2026-12-29)
+// HOLD: 출제에서 뺀 단어. 데이터와 학습 기록은 남아 있으니, 되살리려면 여기서 지우기만 하면 된다
+const HOLD = new Set(`equivocal obtrusive vacillate furtive castigate recapitulate invective bemoan subjugate tantalize remunerate taciturn circumscribe mollify morose
+  inimical obsequious satiate diffident servile germane credulous perfunctory laconic parsimonious vilify extol obfuscate ponderous repudiate verbose
+  proclivity ignominious estrange pugnacious repatriate evanescent encumber stymie teem ostracize assiduous platitude circumspect intransigent protract
+  solicitous privation exhort preempt propitious obviate acquiesce temerity forbearance sagacious embezzle explicate extemporaneous recant indolent
+  soporific equanimity reeducate remorseless forefather heatedly nobly soothingly compassionately understate perplexity indigenously underrate tediously`.split(/\s+/));
+// MOVED: 단계를 옮긴 단어. 여기서 지우면 원래 단계로 돌아간다
+const MOVED = {};
+Object.entries({
+  1: `means media particular specific discount impact percentage purchase growth regard factor digital submit researcher interaction generate connection
+  perception identify upcoming expectation outcome consequence participation mental unexpected meaningful necessity enable capacity reinforce
+  observation landscape diverse awareness decade feedback mechanism multiple route consistent regardless interpretation fundamental annual prove whereas
+  notion potentially scale valuable external selection management ideal transportation navigate reaction encounter evolutionary significance dynamic
+  expose innovation collective preparation investment overall impose circumstance variation unlikely proper evolution artistic norm monitor logical
+  exceed sensory`,
+  2: `cognition flourishing integration subsequently validity validate indifference paradigm accumulation intuitive reluctantly nuance subconscious doze
+  purify humiliate paralyze oppress shiver fasten`,
+}).forEach(([lv, t]) => t.split(/\s+/).forEach(w => { MOVED[w] = +lv; }));
 function addWords(unit, text, lv = 2) {
   const list = text.trim().split('\n').filter(l => l.trim()).map(line => {
     const [w, ipa, pos, ko, hint, ex, exKo] = line.split('|').map(s => s.trim());
-    return { w, ipa, pos, ko, hint, ex, exKo, unit, lv };
+    return { w, ipa, pos, ko, hint, ex, exKo, unit, lv: MOVED[w] || lv };
   });
   UNITS.push({ name: unit, list });
 }
@@ -17,7 +36,7 @@ function addWords(unit, text, lv = 2) {
 function finishWords() {
   let seed = 20261222; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   for (const lv of [1, 2, 3]) {
-    const l = []; for (const u of UNITS) for (const x of u.list) if (x.lv === lv && !WORD[x.w]) { WORD[x.w] = x; l.push(x); }
+    const l = []; for (const u of UNITS) for (const x of u.list) if (x.lv === lv && !WORD[x.w] && !HOLD.has(x.w)) { WORD[x.w] = x; l.push(x); }
     for (let i = l.length - 1; i > 0; i--) { const j = rnd() * (i + 1) | 0; [l[i], l[j]] = [l[j], l[i]]; }
     WORDS.push(...l);
   }
@@ -60,6 +79,9 @@ const NEAR = [ ['abandon', 'discard', 'eliminate'], ['alter', 'modify', 'transfo
   ['assert', 'contend', 'proclaim'], ['assess', 'evaluate', 'estimate'], ['anticipate', 'foresee', 'speculate', 'presume', 'assume', 'deduce', 'infer'], ['depict', 'portray', 'articulate'], ['discern', 'perceive', 'distinguish', 'differentiate', 'detect'], ['authentic', 'genuine', 'valid', 'legitimate'], ['verify', 'demonstrate'], ['refute', 'contradict'], ['indicate', 'signify', 'symbolize', 'imply', 'manifest', 'embody'], ['formulate', 'devise', 'compose'], ['notion', 'concept', 'perception', 'perspective', 'outlook', 'insight'], ['rationale', 'premise', 'principle', 'criterion'], ['inherent', 'intrinsic', 'innate'], ['integral', 'indispensable', 'essential', 'crucial'], ['tedious', 'monotonous', 'mundane', 'mediocre'], ['tentative', 'temporary'], ['misconception', 'illusion', 'fallacy', 'bias', 'prejudice'], ['conventional', 'convention', 'ritual'], ['envision', 'conceive'], ['coincide', 'simultaneously'], ['prompt', 'immediate'], ['undermine', 'impair', 'degrade'], ['chronicle', 'archive'],
   ['commence', 'initiate', 'launch', 'embark'], ['impede', 'obstruct', 'disrupt', 'hinder', 'interrupt', 'interfere'], ['alleviate', 'relieve', 'soothe', 'diminish'], ['flee', 'retreat', 'recede'], ['shatter', 'demolish', 'devastate'], ['surpass', 'exceed', 'outweigh', 'overtake', 'excel', 'overcome'], ['endure', 'withstand', 'bear', 'undergo'], ['persist', 'prolong', 'linger'], ['halt', 'cease', 'terminate', 'expire'], ['cling', 'adhere', 'attach'], ['scatter', 'disperse', 'distribute'], ['vanish', 'fade', 'perish'], ['reinforce', 'intensify', 'enhance'], ['evade', 'avert'], ['ascend', 'soar', 'leap'], ['descend', 'plunge'], ['enclose', 'encompass', 'incorporate'], ['invade', 'intrude', 'violate', 'breach'], ['restore', 'revive', 'retrieve', 'mend', 'reverse'], ['roam', 'hover', 'glide'], ['entitle', 'qualify', 'eligible', 'enable'], ['overwhelm', 'dazzle', 'conquer'], ['divert', 'distract', 'deviate'], ['magnify', 'expand', 'amplify', 'exaggerate'], ['originate', 'derive'], ['implement', 'fulfill', 'conduct', 'accomplish', 'enforce'], ['strive', 'endeavor'], ['monitor', 'observe', 'surveillance'], ['exert', 'inflict', 'impose'], ['submerge', 'immerse'], ['facilitate', 'accelerate', 'hasten', 'promote'], ['seize', 'grasp'], ['deprive', 'withdraw'],
   ['ample', 'adequate', 'abundant', 'lavish'], ['absurd', 'bizarre', 'peculiar', 'eccentric'], ['adverse', 'detrimental', 'toxic'], ['delicate', 'fragile', 'brittle', 'vulnerable', 'feeble', 'subtle'], ['magnificent', 'exquisite', 'elegant', 'outstanding', 'superior'], ['conspicuous', 'prominent', 'distinct', 'apparent', 'explicit', 'vivid', 'visible', 'tangible'], ['desperate', 'frantic', 'futile', 'vain'], ['flexible', 'versatile'], ['eternal', 'perpetual', 'permanent', 'immortal', 'infinite', 'constant'], ['meager', 'scarce', 'inferior'], ['tranquil', 'solemn'], ['spontaneous', 'voluntary', 'autonomous', 'arbitrary', 'impulsive', 'deliberate'], ['prevalent', 'dominant'], ['sophisticated', 'intricate', 'elaborate', 'delicate', 'exquisite', 'subtle'], ['naive', 'ignorant'], ['remote', 'distant', 'isolate'], ['fierce', 'intense', 'acute', 'hostile'], ['formidable', 'overwhelm'], ['drastic', 'erratic'], ['crude', 'primitive', 'coarse', 'clumsy'], ['dense', 'compact'], ['identical', 'equivalent'], ['invaluable', 'intrinsic'], ['obsolete', 'redundant'], ['comprehensive', 'profound'], ['plausible', 'feasible', 'valid'], ['candid', 'naive'], ['sheer', 'intact'], ['contemporary', 'current'], ['opaque', 'obscure', 'vague'],
+  // 2026-12-29 기출 보강 단어
+  ['reduce', 'diminish', 'decline', 'shrink', 'lessen'], ['avoid', 'evade', 'avert'], ['obvious', 'apparent', 'explicit', 'evident', 'manifest', 'conspicuous'], ['seek', 'pursue', 'aspire'], ['attempt', 'endeavor', 'strive'], ['prevent', 'hinder', 'prohibit', 'avert', 'inhibit'], ['rapid', 'swift', 'prompt'], ['satisfy', 'fulfill', 'gratify'], ['influence', 'impact'], ['affect', 'influence'], ['separate', 'distinct', 'isolate'], ['divide', 'split', 'distribute'], ['describe', 'depict', 'portray', 'characterize', 'illustrate'], ['reveal', 'disclose', 'expose', 'unveil'], ['precise', 'accurate', 'exact'], ['recognize', 'acknowledge', 'perceive', 'identify', 'admit'], ['admit', 'confess', 'acknowledge'], ['emotion', 'sentiment'], ['achieve', 'attain', 'accomplish', 'fulfill'], ['argue', 'assert', 'contend', 'insist', 'claim'], ['cooperation', 'collaboration', 'coordination'], ['benefit', 'advantage', 'profit', 'merit'], ['merely', 'solely', 'simply'], ['ultimately', 'eventually'], ['constantly', 'continually', 'continuously', 'consistently', 'steadily'], ['frequently', 'constantly', 'continually'], ['significantly', 'considerably', 'substantially', 'remarkably'], ['attitude', 'manner'], ['refuse', 'reject', 'decline', 'deny'], ['harm', 'damage', 'injury'], ['disturb', 'interrupt', 'disrupt', 'interfere'], ['wisdom', 'insight'], ['context', 'circumstance'], ['relation', 'connection', 'relationship', 'interaction'], ['assist', 'aid', 'support'], ['propose', 'recommend', 'suggest'], ['starve', 'famine'], ['fulfillment', 'satisfaction', 'accomplishment'], ['inherently', 'fundamentally', 'essentially'], ['predominantly', 'primarily', 'mainly', 'largely', 'mostly'], ['visualize', 'envision', 'conceive'], ['encourage', 'inspire', 'motivate', 'promote'], ['necessarily', 'inevitably'], ['confirm', 'verify'], ['element', 'component', 'factor', 'ingredient'], ['consist', 'comprise', 'compose', 'constitute'], ['rarely', 'scarcely', 'seldom', 'barely'], ['gradually', 'steadily'], ['intentionally', 'deliberately', 'purposely', 'consciously'], ['ancestor', 'forefather', 'predecessor'], ['participate', 'engage', 'involve', 'attend'], ['establish', 'found', 'institute'], ['belief', 'conviction', 'faith'], ['strategy', 'tactic'], ['explore', 'investigate', 'probe'], ['connect', 'attach', 'associate', 'link'], ['replace', 'substitute'], ['adjust', 'adapt', 'modify', 'regulate'], ['remain', 'linger', 'persist', 'stay'], ['categorize', 'classify', 'sort'], ['uncertain', 'ambiguous', 'doubtful'], ['consideration', 'compassion'], ['vulnerability', 'weakness'], ['endanger', 'threaten', 'jeopardize'], ['depend', 'rely'], ['organize', 'arrange', 'prepare'], ['demand', 'request', 'requirement'], ['delay', 'suspension'], ['explicitly', 'clearly', 'obviously', 'apparently'], ['efficacy', 'effectiveness', 'efficiency'], ['express', 'convey'], ['communicate', 'convey', 'transmit'], ['conceptual', 'abstract', 'theoretical'], ['empathize', 'sympathize'], ['sensitive', 'delicate', 'keen'], ['artificial', 'synthetic'], ['operate', 'manage', 'function'], ['represent', 'symbolize', 'signify', 'indicate'], ['criticize', 'condemn', 'accuse', 'denounce'], ['survive', 'endure'], ['prefer', 'favor'], ['imagination', 'fantasy'], ['structure', 'framework'], ['gap', 'discrepancy', 'disparity'], ['disadvantage', 'drawback', 'defect', 'flaw'], ['environment', 'surroundings', 'habitat'], ['thereby', 'thus', 'hence', 'accordingly'], ['serve', 'provide', 'supply', 'offer'],
+  ['accept', 'accommodate', 'adopt', 'embrace'], ['prevent', 'preclude', 'deter'], ['publish', 'publicize', 'proclaim', 'issue'], ['divide', 'separate', 'diverge', 'segregate'], ['unconsciously', 'subconsciously', 'inadvertently'], ['disturb', 'distract', 'bother'], ['reveal', 'divulge'], ['explore', 'examine'], ['merely', 'purely', 'only'], ['significantly', 'severely', 'greatly', 'enormously', 'exceedingly'], ['survive', 'subsist'], ['connect', 'combine'], ['compete', 'contend', 'confront'], ['harm', 'hazard'], ['delay', 'procrastinate'], ['attempt', 'endeavor'], ['frustrated', 'discouraged', 'desperate'],
 ];
 const NEARSET = {};
 NEAR.forEach(g => g.forEach(a => g.forEach(b => { if (a !== b) (NEARSET[a] = NEARSET[a] || new Set()).add(b); })));
@@ -78,4 +100,37 @@ function distractors(word) {
   if (out.length < 3) take(shuffle(WORDS.filter(x => x !== word && x.pos !== word.pos).map(x => ({ x }))));
   return out;
 }
-if (typeof module !== 'undefined') module.exports = { LEVELS, UNITS, WORDS, WORD, NEAR, POS, addWords, finishWords, wordPattern, distractors, koTokens };
+// 불규칙 변화형. 동사는 '과거|과거분사', 명사는 '복수형'. 둘 다 맞는 형태는 / 로 나눈다.
+// 앱에 실린 뜻에 맞는 변화만 적는다. 규칙 변화(-s, -es, -ies, -ed, 자음 겹치기)는 적지 않는다.
+const VERBS = {
+  arise: 'arose|arisen', bear: 'bore|borne', beat: 'beat|beaten', bid: 'bid|bid', bind: 'bound|bound', breed: 'bred|bred', broadcast: 'broadcast|broadcast', burst: 'burst|burst',
+  cast: 'cast|cast', cling: 'clung|clung', deal: 'dealt|dealt', draw: 'drew|drawn', drive: 'drove|driven', dwell: 'dwelt / dwelled|dwelt / dwelled', fit: 'fitted / fit|fitted / fit', flee: 'fled|fled',
+  forbid: 'forbade|forbidden', foresee: 'foresaw|foreseen', foretell: 'foretold|foretold', forsake: 'forsook|forsaken', grind: 'ground|ground', hold: 'held|held', kneel: 'knelt / kneeled|knelt / kneeled',
+  knit: 'knitted / knit|knitted / knit', lead: 'led|led', lean: 'leaned / leant|leaned / leant', leap: 'leaped / leapt|leaped / leapt', leave: 'left|left', mean: 'meant|meant', meet: 'met|met', mislead: 'misled|misled',
+  offset: 'offset|offset', outdo: 'outdid|outdone', outgrow: 'outgrew|outgrown', overcome: 'overcame|overcome', overhear: 'overheard|overheard', override: 'overrode|overridden', overrun: 'overran|overrun',
+  oversee: 'oversaw|overseen', overtake: 'overtook|overtaken', overthrow: 'overthrew|overthrown', plead: 'pleaded / pled|pleaded / pled', prove: 'proved|proved / proven', repay: 'repaid|repaid', run: 'ran|run',
+  seek: 'sought|sought', shed: 'shed|shed', shrink: 'shrank / shrunk|shrunk', sneak: 'sneaked / snuck|sneaked / snuck', spill: 'spilled / spilt|spilled / spilt', split: 'split|split', spoil: 'spoiled / spoilt|spoiled / spoilt',
+  spring: 'sprang / sprung|sprung', stand: 'stood|stood', stick: 'stuck|stuck', sting: 'stung|stung', strike: 'struck|struck', strive: 'strove / strived|striven / strived', swear: 'swore|sworn', sweep: 'swept|swept',
+  swell: 'swelled|swollen / swelled', tear: 'tore|torn', thrust: 'thrust|thrust', tread: 'trod|trodden / trod', undergo: 'underwent|undergone', underlie: 'underlay|underlain', undertake: 'undertook|undertaken',
+  uphold: 'upheld|upheld', wear: 'wore|worn', weave: 'wove|woven', withdraw: 'withdrew|withdrawn', withhold: 'withheld|withheld', withstand: 'withstood|withstood',
+};
+const PLURALS = {
+  aircraft: 'aircraft', analysis: 'analyses', antithesis: 'antitheses', apparatus: 'apparatuses / apparatus', auditorium: 'auditoriums / auditoria', aurora: 'auroras / aurorae', axis: 'axes', basis: 'bases',
+  consortium: 'consortia / consortiums', cortex: 'cortices / cortexes', craftsman: 'craftsmen', crisis: 'crises', criterion: 'criteria', curriculum: 'curricula / curriculums', diagnosis: 'diagnoses', dwarf: 'dwarfs / dwarves',
+  emphasis: 'emphases', equilibrium: 'equilibria / equilibriums', formula: 'formulas / formulae', fungus: 'fungi / funguses', headquarters: 'headquarters', hypothesis: 'hypotheses', index: 'indexes / indices', larva: 'larvae',
+  means: 'means', metamorphosis: 'metamorphoses', minimum: 'minimums / minima', moratorium: 'moratoriums / moratoria', nebula: 'nebulae / nebulas', nemesis: 'nemeses', nobleman: 'noblemen', nucleus: 'nuclei',
+  offspring: 'offspring', paralysis: 'paralyses', phenomenon: 'phenomena', plateau: 'plateaus / plateaux', radius: 'radii / radiuses', referendum: 'referendums / referenda', species: 'species', spectrum: 'spectra / spectrums',
+  spokesperson: 'spokespeople / spokespersons', statesman: 'statesmen', stimulus: 'stimuli', supernova: 'supernovae / supernovas', synopsis: 'synopses', synthesis: 'syntheses', thesis: 'theses', virtuoso: 'virtuosos / virtuosi',
+};
+// 앱에 복수형으로 실린 단어: 단수형
+const SINGULARS = { algae: 'alga', bacteria: 'bacterium', media: 'medium' };
+// 뜻을 본 뒤에만 보여 주는 변화형 표시. 해당 없는 단어는 빈 문자열
+function formsHtml(w) {
+  const own = o => Object.prototype.hasOwnProperty.call(o, w), cell = (n, f) => `<span><small>${n}</small><b lang="en">${f}</b></span>`;
+  const box = (title, cells) => `<div class="forms"><p>${title}</p><div>${cells}</div></div>`;
+  if (own(VERBS)) { const [a, b] = VERBS[w].split('|'); return box('불규칙 동사', cell('원형', w) + cell('과거', a) + cell('과거분사', b)); }
+  if (own(PLURALS)) return box(PLURALS[w] === w ? '단수와 복수가 같은 명사' : '불규칙 복수형', cell('단수', w) + cell('복수', PLURALS[w]));
+  if (own(SINGULARS)) return box('이 단어가 복수형', cell('단수', SINGULARS[w]) + cell('복수', w));
+  return '';
+}
+if (typeof module !== 'undefined') module.exports = { LEVELS, HOLD, MOVED, VERBS, PLURALS, SINGULARS, formsHtml, UNITS, WORDS, WORD, NEAR, POS, addWords, finishWords, wordPattern, distractors, koTokens };

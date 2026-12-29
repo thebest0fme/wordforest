@@ -18,7 +18,7 @@ function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); return tru
 function load() {
   try { const t = localStorage.getItem(KEY); if (t) S = migrate(JSON.parse(t)); } catch (e) { S = freshState(); }
   if (DEMO && !S.ch) demoState();
-  if (S.ses) { S.ses.q = S.ses.q.filter(t => WORD[t.w]); if (!S.ses.q.length) S.ses = null; }   // 목록에서 빠진 단어는 건너뛴다
+  if (S.ses) { S.ses.q = S.ses.q.filter(t => WORD[t.w]); S.ses.missed = (S.ses.missed || []).filter(w => WORD[w]); if (!S.ses.q.length) S.ses = null; }   // 목록에서 빠진 단어는 건너뛴다
   giveRoom('study');
 }
 function migrate(o) { const f = freshState(); if (!o || o.v !== 1 || typeof o.w !== 'object') throw new Error('기록 형식이 달라요'); return { ...f, ...o, set: { ...f.set, ...o.set }, streak: { ...f.streak, ...o.streak } }; }

@@ -5106,3 +5106,139 @@ withdrawn|wɪðˈdrɔːn|a|내성적인|After the accident, he became quiet and 
 witty|ˈwɪti|a|재치 있는|Her witty answer made everyone laugh.|He is known for his witty remarks.|그는 재치 있는 말로 유명하다.
 wrench|rentʃ|v|비틀다, 삐다|He wrenched the door open.|She wrenched her knee while skiing.|그녀는 스키를 타다가 무릎을 삐었다.
 `, 2);
+addWords('기출 보강 1', `
+reduce|rɪˈduːs|v|줄이다, 낮추다|Turn off the lights to reduce your electric bill.|The city plans to reduce traffic by adding more buses.|그 도시는 버스를 늘려 교통량을 줄일 계획이다.
+environment|ɪnˈvaɪrənmənt|n|환경|Plastic waste harms the environment.|Children learn best in a safe environment.|아이들은 안전한 환경에서 가장 잘 배운다.
+serve|sɜːrv|v|(음식을) 제공하다, 봉사하다, 역할을 하다|The restaurant serves breakfast until ten.|This old box serves as a table.|이 낡은 상자는 탁자 역할을 한다.
+benefit|ˈbenɪfɪt|n|이익, 혜택; 이롭게 하다|One benefit of walking is better health.|Members receive many benefits, such as free parking.|회원은 무료 주차 같은 많은 혜택을 받는다.
+influence|ˈɪnfluəns|n|영향, 영향력; 영향을 미치다|Parents have a strong influence on their children.|The influence of his music can still be heard today.|그의 음악이 미친 영향은 오늘날에도 느낄 수 있다.
+behavior|bɪˈheɪvjər|n|행동, 행위|The teacher praised the class for its good behavior.|Scientists study the behavior of wild monkeys.|과학자들은 야생 원숭이의 행동을 연구한다.
+avoid|əˈvɔɪd|v|피하다|He took another road to avoid the traffic.|You should avoid drinking coffee late at night.|밤늦게 커피를 마시는 것은 피해야 한다.
+accept|əkˈsept|v|받아들이다, 수락하다|She was happy to accept the job offer.|He found it hard to accept the truth.|그는 진실을 받아들이기 어려웠다.
+function|ˈfʌŋkʃn|n|기능|The main function of the heart is to pump blood.|This phone has a useful translation function.|이 전화기에는 유용한 번역 기능이 있다.
+limit|ˈlɪmɪt|n|한계, 제한; 제한하다|The speed limit on this road is 50 kilometers per hour.|There is a limit to how much we can remember.|우리가 기억할 수 있는 양에는 한계가 있다.
+emotion|ɪˈmoʊʃn|n|감정, 정서|Anger and joy are strong emotions.|Actors must show emotion with their faces.|배우는 얼굴로 감정을 보여 주어야 한다.
+prefer|prɪˈfɜːr|v|더 좋아하다, 선호하다|I like coffee, but I prefer tea.|Many students prefer studying in the library to studying at home.|많은 학생이 집보다 도서관에서 공부하는 것을 더 좋아한다.
+encourage|ɪnˈkɜːrɪdʒ|v|격려하다, 장려하다|My coach encouraged me to try again.|The program encourages young people to read more books.|그 프로그램은 청소년에게 책을 더 많이 읽도록 장려한다.
+apply|əˈplaɪ|v|지원하다, 적용하다, 바르다|She applied for a job at the bank.|You can apply this rule to every question.|이 규칙은 모든 문제에 적용할 수 있다.
+concern|kənˈsɜːrn|n|걱정, 관심사; 걱정하게 하다|Her parents' main concern was her safety.|There is growing concern about water pollution.|수질 오염에 대한 걱정이 커지고 있다.
+attract|əˈtrækt|v|끌다, 끌어들이다|Bright flowers attract bees.|The festival attracts thousands of visitors every year.|그 축제는 매년 수천 명의 방문객을 끌어들인다.
+express|ɪkˈspres|v|표현하다, 나타내다|He gave her flowers to express his thanks.|She expresses her feelings through painting.|그녀는 그림으로 자신의 감정을 표현한다.
+participate|pɑːrˈtɪsɪpeɪt|v|참가하다, 참여하다|All students can participate in the race.|More than 200 people participated in the survey.|200명이 넘는 사람이 그 설문 조사에 참여했다.
+achieve|əˈtʃiːv|v|이루다, 달성하다|She worked hard to achieve her dream.|The team achieved its goal in only three months.|그 팀은 겨우 석 달 만에 목표를 달성했다.
+explore|ɪkˈsplɔːr|v|탐험하다, 탐구하다|The children explored the dark cave with a flashlight.|This book explores the history of money.|이 책은 돈의 역사를 탐구한다.
+depend|dɪˈpend|v|의존하다, 달려 있다|Baby birds depend on their parents for food.|The price depends on the size of the room.|가격은 방의 크기에 달려 있다.
+strategy|ˈstrætədʒi|n|전략|The coach explained his strategy for winning the game.|The company needs a new strategy to sell its products.|그 회사는 제품을 팔기 위한 새로운 전략이 필요하다.
+seek|siːk|v|찾다, 구하다, 추구하다|If you feel sick, seek help from a doctor.|Many birds seek warmer places in winter.|많은 새가 겨울에 더 따뜻한 곳을 찾는다.
+describe|dɪˈskraɪb|v|묘사하다, 말로 설명하다|Can you describe the man you saw?|She described her hometown in detail.|그녀는 자신의 고향을 자세히 묘사했다.
+connect|kəˈnekt|v|연결하다, 잇다|A bridge connects the island to the city.|The printer is connected to my computer.|프린터는 내 컴퓨터에 연결되어 있다.
+compare|kəmˈper|v|비교하다|Compare the two prices before you buy.|The study compared city children with country children.|그 연구는 도시 아이들과 시골 아이들을 비교했다.
+recognize|ˈrekəɡnaɪz|v|알아보다, 인정하다|I didn't recognize him with his new haircut.|He was recognized as the best player of the year.|그는 올해 최고의 선수로 인정받았다.
+remain|rɪˈmeɪn|v|계속 ~이다, 남다|Please remain seated until the bus stops.|Only two cookies remained in the jar.|병에는 쿠키가 두 개만 남았다.
+experiment|ɪkˈsperɪmənt|n|실험; 실험하다|We did an experiment with water and oil in science class.|The experiment showed that plants grow faster in warm air.|그 실험은 식물이 따뜻한 공기에서 더 빨리 자란다는 것을 보여 주었다.
+establish|ɪˈstæblɪʃ|v|설립하다, 확립하다|The school was established in 1950.|It takes time to establish good habits.|좋은 습관을 확립하는 데는 시간이 걸린다.
+belief|bɪˈliːf|n|믿음, 신념|It is my belief that everyone can learn.|Her belief in herself helped her succeed.|자신에 대한 믿음이 그녀가 성공하는 데 도움이 되었다.
+familiar|fəˈmɪliər|a|익숙한, 친숙한|I know this song; it sounds familiar.|She was glad to see a familiar face in the crowd.|그녀는 사람들 속에서 낯익은 얼굴을 보고 반가웠다.
+affect|əˈfekt|v|영향을 미치다|Lack of sleep affects your health.|The heavy rain affected the whole region.|폭우는 그 지역 전체에 영향을 미쳤다.
+reflect|rɪˈflekt|v|비추다, 반영하다, 곰곰이 생각하다|The lake reflects the mountains like a mirror.|Our clothes often reflect our personality.|우리의 옷은 흔히 우리의 성격을 반영한다.
+argue|ˈɑːrɡjuː|v|주장하다, 말다툼하다|The brothers always argue about the TV.|Some experts argue that homework is not helpful.|일부 전문가는 숙제가 도움이 되지 않는다고 주장한다.
+gap|ɡæp|n|틈, 격차|The cat went through a gap in the fence.|The gap between rich and poor is growing.|부유층과 빈곤층의 격차가 커지고 있다.
+communicate|kəˈmjuːnɪkeɪt|v|의사소통하다, 전달하다|Deaf people can communicate with their hands.|Dolphins communicate with each other by making sounds.|돌고래는 소리를 내어 서로 의사소통한다.
+structure|ˈstrʌktʃər|n|구조, 구조물|The bridge is a strong steel structure.|This chapter explains the structure of a plant cell.|이 장은 식물 세포의 구조를 설명한다.
+prevent|prɪˈvent|v|막다, 예방하다|Washing your hands helps prevent colds.|The fence prevents children from falling into the river.|그 울타리는 아이들이 강에 빠지는 것을 막아 준다.
+advantage|ədˈvæntɪdʒ|n|장점, 유리한 점|Being tall is an advantage in basketball.|One advantage of living here is the clean air.|이곳에 사는 장점 중 하나는 깨끗한 공기이다.
+represent|ˌreprɪˈzent|v|나타내다, 대표하다|Each star on the map represents a city.|She represented her country at the Olympics.|그녀는 올림픽에서 자기 나라를 대표했다.
+replace|rɪˈpleɪs|v|대신하다, 교체하다|He replaced the broken window with a new one.|Robots cannot replace good teachers.|로봇이 훌륭한 교사를 대신할 수는 없다.
+delay|dɪˈleɪ|n|지연, 연기; 미루다|The snow caused a two-hour delay at the airport.|We are sorry for the delay in answering your email.|이메일 답변이 지연된 점 사과드립니다.
+demand|dɪˈmænd|n|수요, 요구; 요구하다|In summer, the demand for ice cream goes up.|The factory cannot meet the demand for its new car.|그 공장은 새 자동차의 수요를 맞추지 못하고 있다.
+survive|sərˈvaɪv|v|살아남다, 생존하다|No one can survive long without water.|Only a few trees survived the fire.|몇 그루의 나무만 그 화재에서 살아남았다.
+reveal|rɪˈviːl|v|드러내다, 밝히다|He opened the curtain to reveal a new car.|The test revealed a problem with the engine.|그 검사는 엔진의 문제를 드러냈다.
+separate|ˈseprət|a|분리된, 별개의; 분리하다|The brothers sleep in separate rooms.|Keep raw meat separate from other food.|생고기는 다른 음식과 분리해서 보관해라.
+attempt|əˈtempt|n|시도; 시도하다|She passed the driving test on her third attempt.|He made no attempt to hide his anger.|그는 화를 감추려는 시도도 하지 않았다.
+context|ˈkɑːntekst|n|문맥, 맥락|You can guess a new word from its context.|We must understand the event in its historical context.|우리는 그 사건을 역사적 맥락에서 이해해야 한다.
+frequently|ˈfriːkwəntli|ad|자주, 빈번히|Buses run frequently here, every five minutes.|He frequently travels abroad for work.|그는 일 때문에 자주 해외로 나간다.
+contrast|ˈkɑːntræst|n|대조, 차이; 대조하다|There is a sharp contrast between black and white.|In contrast to his brother, he is very quiet.|형과는 대조적으로 그는 매우 조용하다.
+predict|prɪˈdɪkt|v|예측하다|Dark clouds helped us predict the rain.|It is difficult to predict the future of the economy.|경제의 미래를 예측하기는 어렵다.
+operate|ˈɑːpəreɪt|v|작동하다, 운영하다, 수술하다|Read the guide to learn how to operate the machine.|The family operates a small hotel by the sea.|그 가족은 바닷가에서 작은 호텔을 운영한다.
+publish|ˈpʌblɪʃ|v|출판하다, 발표하다|Her first book was published last year.|The results were published in a science magazine.|그 결과는 과학 잡지에 발표되었다.
+confirm|kənˈfɜːrm|v|확인하다, 확정하다|Please call the hotel to confirm your booking.|The doctor confirmed that his arm was broken.|의사는 그의 팔이 부러졌음을 확인했다.
+refer|rɪˈfɜːr|v|가리키다, 언급하다, 참고하다|The word "it" refers to the dog in this sentence.|He often refers to his notes during a speech.|그는 연설 중에 자주 메모를 참고한다.
+adjust|əˈdʒʌst|v|조절하다, 적응하다|You can adjust the height of this chair.|It took him a month to adjust to his new school.|그가 새 학교에 적응하는 데 한 달이 걸렸다.
+chemical|ˈkemɪkl|n|화학 물질|Dangerous chemicals are kept in a locked room.|The factory was fined for putting chemicals into the river.|그 공장은 강에 화학 물질을 버려 벌금을 냈다.
+obvious|ˈɑːbviəs|a|분명한, 명백한|His red face made it obvious that he was angry.|There is no obvious reason for the change.|그 변화에 뚜렷한 이유는 없다.
+imagination|ɪˌmædʒɪˈneɪʃn|n|상상력, 상상|The boy used his imagination to turn a box into a ship.|Good stories excite the reader's imagination.|좋은 이야기는 독자의 상상력을 자극한다.
+compete|kəmˈpiːt|v|경쟁하다, 겨루다|Ten teams will compete for the gold cup.|Small shops find it hard to compete with large supermarkets.|작은 가게는 대형 슈퍼마켓과 경쟁하기 어렵다.
+organize|ˈɔːrɡənaɪz|v|준비하다, 정리하다, 조직하다|She organized her books by color.|The students organized a music festival.|학생들이 음악 축제를 준비했다.
+cooperation|koʊˌɑːpəˈreɪʃn|n|협력, 협동|We finished early thanks to everyone's cooperation.|The project needs close cooperation between the two countries.|그 사업에는 두 나라의 긴밀한 협력이 필요하다.
+necessarily|ˌnesəˈserəli|ad|반드시, 필연적으로|Expensive things are not necessarily good.|More money does not necessarily bring happiness.|돈이 더 많다고 반드시 행복해지는 것은 아니다.
+merely|ˈmɪrli|ad|단지, 그저|He is not angry; he is merely tired.|She was merely trying to help.|그녀는 단지 도우려고 했을 뿐이다.
+element|ˈelɪmənt|n|요소, 원소|Oxygen is a chemical element.|Trust is a key element of friendship.|신뢰는 우정의 핵심 요소이다.
+constantly|ˈkɑːnstəntli|ad|끊임없이, 계속|The baby cried constantly all night.|Fashion is constantly changing.|유행은 끊임없이 변한다.
+sensitive|ˈsensətɪv|a|민감한, 예민한|My skin is sensitive to the sun.|Dogs are more sensitive to sound than humans.|개는 인간보다 소리에 더 민감하다.
+creature|ˈkriːtʃər|n|생물, 생명체|Whales are the largest creatures in the sea.|Strange creatures live at the bottom of the ocean.|바다 밑바닥에는 이상한 생물이 산다.
+gradually|ˈɡrædʒuəli|ad|점차, 서서히|The sky gradually became dark.|His English is gradually improving.|그의 영어는 점차 나아지고 있다.
+citizen|ˈsɪtɪzn|n|시민, 국민|Every citizen over 18 can vote.|The mayor listened to the citizens' opinions.|시장은 시민들의 의견을 들었다.
+artificial|ˌɑːrtɪˈfɪʃl|a|인공의, 인위적인|These are artificial flowers made of plastic.|The drink contains no artificial colors.|그 음료에는 인공 색소가 들어 있지 않다.
+pursue|pərˈsuː|v|추구하다, 뒤쫓다|The police pursued the thief down the street.|She left her job to pursue her dream of becoming a singer.|그녀는 가수의 꿈을 좇아 직장을 그만두었다.
+consideration|kənˌsɪdəˈreɪʃn|n|고려, 배려|After long consideration, he chose the blue car.|Show some consideration for your neighbors.|이웃을 좀 배려해라.
+manner|ˈmænər|n|방식, 태도|He spoke to us in a friendly manner.|The work was done in a careful manner.|그 일은 꼼꼼한 방식으로 이루어졌다.
+attitude|ˈætɪtuːd|n|태도, 마음가짐|A positive attitude helps you learn faster.|His attitude toward work has changed.|일에 대한 그의 태도가 바뀌었다.
+divide|dɪˈvaɪd|v|나누다|Mom divided the cake into eight pieces.|The river divides the city into two parts.|그 강은 도시를 두 부분으로 나눈다.
+afford|əˈfɔːrd|v|~할 여유가 있다|I can't afford a new computer; it's too expensive.|They could not afford to buy a house.|그들은 집을 살 여유가 없었다.
+ancestor|ˈænsestər|n|조상, 선조|My ancestors came to this village 300 years ago.|Humans and apes share a common ancestor.|인간과 유인원은 공통 조상을 가지고 있다.
+assist|əˈsɪst|v|돕다, 거들다|A nurse assisted the doctor during the operation.|The robot assists workers in lifting heavy boxes.|그 로봇은 직원들이 무거운 상자를 드는 것을 돕는다.
+significantly|sɪɡˈnɪfɪkəntli|ad|상당히, 크게|Prices rose significantly, from 5 to 10 dollars.|Exercise can significantly improve your mood.|운동은 기분을 크게 나아지게 할 수 있다.
+rapid|ˈræpɪd|a|빠른, 급속한|The rapid river carried the boat away.|The country has seen rapid economic growth.|그 나라는 급속한 경제 성장을 겪었다.
+frustrated|ˈfrʌstreɪtɪd|a|좌절한, 답답해하는|He felt frustrated because the door would not open.|Frustrated customers complained about the long wait.|답답해진 손님들이 긴 대기 시간에 대해 불평했다.
+harm|hɑːrm|n|해, 피해; 해치다|The dog is friendly and will do you no harm.|Too much sun can cause harm to your skin.|햇볕을 너무 많이 쬐면 피부에 해가 될 수 있다.
+relation|rɪˈleɪʃn|n|관계, 관련|The two countries have good relations.|There is a close relation between sleep and memory.|수면과 기억 사이에는 밀접한 관계가 있다.
+rarely|ˈrerli|ad|좀처럼 ~하지 않는, 드물게|It rarely snows in this warm city.|He rarely talks about his family.|그는 좀처럼 가족 이야기를 하지 않는다.
+precise|prɪˈsaɪs|a|정확한, 정밀한|We need the precise time, down to the second.|The map gives the precise location of the hospital.|그 지도는 병원의 정확한 위치를 알려 준다.
+concentrate|ˈkɑːnsntreɪt|v|집중하다|I can't concentrate with that loud music.|She closed the door to concentrate on her homework.|그녀는 숙제에 집중하려고 문을 닫았다.
+prioritize|praɪˈɔːrətaɪz|v|우선순위를 정하다, 우선시하다|You have many tasks, so prioritize the important ones.|Good companies prioritize the safety of their workers.|좋은 회사는 직원의 안전을 우선시한다.
+thereby|ˌðerˈbaɪ|ad|그렇게 함으로써|He won the race, thereby breaking the record.|Regular exercise makes the heart stronger, thereby lowering the risk of disease.|규칙적인 운동은 심장을 튼튼하게 하고, 그렇게 함으로써 병에 걸릴 위험을 낮춘다.
+ultimately|ˈʌltɪmətli|ad|궁극적으로, 결국|After many failures, she ultimately succeeded.|Ultimately, the choice is yours.|궁극적으로 선택은 너의 몫이다.
+satisfy|ˈsætɪsfaɪ|v|만족시키다, 충족하다|One sandwich was not enough to satisfy his hunger.|The new design satisfied most customers.|새 디자인은 대부분의 고객을 만족시켰다.
+consist|kənˈsɪst|v|이루어져 있다, 구성되다|A week consists of seven days.|The team consists of three doctors and two nurses.|그 팀은 의사 세 명과 간호사 두 명으로 이루어져 있다.
+consciously|ˈkɑːnʃəsli|ad|의식적으로|She consciously spoke slowly so that everyone could understand.|We do not consciously control our heartbeat.|우리는 심장 박동을 의식적으로 조절하지 않는다.
+translate|trænzˈleɪt|v|번역하다, 통역하다|Can you translate this letter into Korean?|His novels have been translated into twenty languages.|그의 소설은 20개 언어로 번역되었다.
+wisdom|ˈwɪzdəm|n|지혜|People asked the old man for advice because of his wisdom.|Wisdom comes from experience.|지혜는 경험에서 나온다.
+categorize|ˈkætəɡəraɪz|v|분류하다|We categorized the books by subject.|The animals are categorized into three groups.|그 동물들은 세 무리로 분류된다.
+uncertain|ʌnˈsɜːrtn|a|불확실한, 확신이 없는|I'm uncertain about the answer; it could be A or B.|The future of the project is uncertain.|그 사업의 미래는 불확실하다.
+`, 1);
+addWords('기출 보강 2', `
+visualize|ˈvɪʒuəlaɪz|v|마음속에 그리다, 시각화하다|Close your eyes and visualize a quiet beach.|The chart helps us visualize the data.|그 도표는 우리가 자료를 시각화하는 데 도움을 준다.
+breathe|briːð|v|숨 쉬다, 호흡하다|Fish can breathe under water.|She opened the window to breathe some fresh air.|그녀는 신선한 공기를 마시려고 창문을 열었다.
+admit|ədˈmɪt|v|인정하다, 시인하다|He admitted that he had broken the window.|She finally admitted her mistake.|그녀는 마침내 자신의 실수를 인정했다.
+propose|prəˈpoʊz|v|제안하다, 청혼하다|He proposed a new plan at the meeting.|The scientist proposed a different explanation.|그 과학자는 다른 설명을 제안했다.
+refuse|rɪˈfjuːz|v|거절하다, 거부하다|She refused his offer and said no.|The boy refused to eat his vegetables.|그 소년은 채소를 먹기를 거부했다.
+nonverbal|ˌnɑːnˈvɜːrbl|a|말을 쓰지 않는, 비언어적인|A smile is a kind of nonverbal communication.|Teachers often use nonverbal signals such as hand movements.|교사는 손동작 같은 비언어적 신호를 자주 사용한다.
+disturb|dɪˈstɜːrb|v|방해하다, 불안하게 하다|Don't disturb the baby; she is sleeping.|The noise disturbed the birds in the tree.|그 소음이 나무에 있던 새들을 방해했다.
+fundamentally|ˌfʌndəˈmentəli|ad|근본적으로|The two plans look alike but are fundamentally different.|The internet has fundamentally changed how we shop.|인터넷은 우리가 물건을 사는 방식을 근본적으로 바꾸어 놓았다.
+intentionally|ɪnˈtenʃənəli|ad|의도적으로, 일부러|It was no accident; he broke the cup intentionally.|The writer intentionally left the ending open.|그 작가는 의도적으로 결말을 열어 두었다.
+continually|kənˈtɪnjuəli|ad|계속해서, 되풀이하여|The phone rang continually, so I turned it off.|The company continually updates its software.|그 회사는 계속해서 소프트웨어를 갱신한다.
+orient|ˈɔːrient|v|방향을 맞추다, 적응시키다|Use the stars to orient yourself at night.|The course helps new students orient themselves to college life.|그 과정은 신입생이 대학 생활에 적응하도록 돕는다.
+adaptive|əˈdæptɪv|a|적응할 수 있는, 적응성의|Thick fur is an adaptive feature of animals in cold places.|The human brain is highly adaptive.|인간의 뇌는 적응력이 매우 뛰어나다.
+conclusion|kənˈkluːʒn|n|결론|After looking at all the facts, she reached a conclusion.|Do not jump to conclusions without evidence.|증거 없이 성급하게 결론을 내리지 마라.
+criticize|ˈkrɪtɪsaɪz|v|비판하다, 비난하다|He always criticizes my cooking and never says anything nice.|The plan was criticized for its high cost.|그 계획은 비용이 많이 든다는 이유로 비판받았다.
+inherently|ɪnˈhɪrəntli|ad|본질적으로, 본래|Climbing high mountains is inherently dangerous.|No language is inherently better than another.|본질적으로 다른 언어보다 더 나은 언어는 없다.
+variability|ˌveriəˈbɪləti|n|변동성, 가변성|The variability of the weather makes it hard to plan a picnic.|There is great variability in how fast children grow.|아이들이 자라는 속도에는 큰 차이가 있다.
+exception|ɪkˈsepʃn|n|예외|Everyone must wear a uniform, with no exceptions.|Most birds can fly, but the penguin is an exception.|대부분의 새는 날 수 있지만 펭귄은 예외이다.
+fulfillment|fʊlˈfɪlmənt|n|성취감, 이행|Helping others gives her a sense of fulfillment.|Many people seek fulfillment in their work.|많은 사람이 일에서 성취감을 찾는다.
+explicitly|ɪkˈsplɪsɪtli|ad|명시적으로, 분명하게|The sign explicitly says "No Parking."|The teacher explicitly told us not to use our phones.|선생님은 우리에게 전화기를 쓰지 말라고 분명하게 말씀하셨다.
+vulnerability|ˌvʌlnərəˈbɪləti|n|취약성, 약점|The storm showed the vulnerability of the old houses.|Hackers found a vulnerability in the system.|해커들이 그 시스템의 취약점을 발견했다.
+accessibility|əkˌsesəˈbɪləti|n|접근성, 이용하기 쉬움|The new elevator improved the station's accessibility for wheelchair users.|The accessibility of information has changed our lives.|정보를 쉽게 이용할 수 있게 되면서 우리의 삶이 바뀌었다.
+willingness|ˈwɪlɪŋnəs|n|기꺼이 하려는 마음, 의향|His willingness to help made him popular.|Success requires a willingness to learn from mistakes.|성공하려면 실수에서 기꺼이 배우려는 마음이 필요하다.
+coordination|koʊˌɔːrdɪˈneɪʃn|n|조정, (신체의) 협응|Dancing requires good coordination of the hands and feet.|The rescue needed close coordination between the police and doctors.|그 구조 작업에는 경찰과 의사 사이의 긴밀한 조정이 필요했다.
+encode|ɪnˈkoʊd|v|암호화하다, 부호화하다|The spy encoded the message so no one else could read it.|The brain encodes new information while we study.|뇌는 우리가 공부하는 동안 새로운 정보를 부호화한다.
+disadvantage|ˌdɪsədˈvæntɪdʒ|n|불리한 점, 단점|Being short can be a disadvantage in basketball.|The main disadvantage of the car is its high price.|그 차의 주된 단점은 높은 가격이다.
+unconsciously|ʌnˈkɑːnʃəsli|ad|무의식적으로|He unconsciously bites his nails when he is nervous.|We often unconsciously copy the people around us.|우리는 흔히 무의식적으로 주변 사람을 따라 한다.
+empathize|ˈempəθaɪz|v|공감하다|I lost my dog too, so I can empathize with you.|Good doctors empathize with their patients.|훌륭한 의사는 환자에게 공감한다.
+predominantly|prɪˈdɑːmɪnəntli|ad|대개, 주로|The class is predominantly female, with only two boys.|The region is predominantly agricultural.|그 지역은 주로 농업을 한다.
+conceptual|kənˈseptʃuəl|a|개념의, 개념적인|The plan is still conceptual; nothing has been built yet.|Students need a conceptual understanding of math, not just formulas.|학생들은 공식뿐만 아니라 수학을 개념적으로 이해할 필요가 있다.
+efficacy|ˈefɪkəsi|n|효능, 효험|Tests proved the efficacy of the new medicine.|Some doctors question the efficacy of the treatment.|일부 의사는 그 치료법의 효능에 의문을 제기한다.
+forage|ˈfɔːrɪdʒ|v|먹이를 찾아다니다|Squirrels forage for nuts in the forest.|At night, wild pigs forage near the village.|밤이면 멧돼지들이 마을 근처에서 먹이를 찾아다닌다.
+endanger|ɪnˈdeɪndʒər|v|위험에 빠뜨리다|Driving too fast can endanger other people.|Pollution endangers many kinds of fish.|오염은 많은 종류의 물고기를 위험에 빠뜨린다.
+characterize|ˈkærəktəraɪz|v|특징짓다, ~의 특징이 되다|Tall buildings and busy streets characterize the city.|The disease is characterized by a high fever.|그 병은 고열이 특징이다.
+starve|stɑːrv|v|굶주리다, 굶어 죽다|Without food, the animals will starve.|Many people starved during the war.|전쟁 중에 많은 사람이 굶주렸다.
+`, 2);
