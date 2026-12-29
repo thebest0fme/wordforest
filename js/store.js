@@ -51,7 +51,8 @@ const charOpts = extra => ({ ch: S.ch, wear: S.wear, tail: Math.min(1, S.streak.
 
 // 오늘의 학습: 복습 → (새 단어 10장 → 4지선다)를 반복
 // 고른 단계부터 나오고, 그 위 단계를 다 배우면 아래 단계로 돌아온다
-const freshWords = () => { const l = WORDS.filter(x => !S.w[x.w]); return [...l.filter(x => x.lv >= S.set.lv), ...l.filter(x => x.lv < S.set.lv)]; };
+// 같은 단계 안에서는 학습을 새로 짤 때마다 섞는다. 카드만 보고 꺼도 다음 날 같은 단어로 시작하지 않는다
+const freshWords = () => { const l = [1, 2, 3].flatMap(v => shuffle(WORDS.filter(x => x.lv === v && !S.w[x.w]))); return [...l.filter(x => x.lv >= S.set.lv), ...l.filter(x => x.lv < S.set.lv)]; };
 function planToday(extra) {
   const l = logToday(), due = dueWords(), over = Math.max(0, due.length + l.rev - REVIEW_MAX), goal = Math.max(5, S.set.goal - Math.ceil(over / 2));   // 복습이 많이 밀린 날은 새 단어를 줄인다
   const n = extra ? 10 : Math.max(0, goal - l.new);
@@ -59,7 +60,7 @@ function planToday(extra) {
 }
 function startSession(extra) {
   if (S.ses && S.ses.day === today() && S.ses.q.length) return S.ses;
-  const { rev, fresh } = planToday(extra), q = rev.map(w => ({ t: 'R', w }));
+  const { rev, fresh } = planToday(extra), q = shuffle(rev.slice()).map(w => ({ t: 'R', w }));   // 오늘 할 복습은 급한 것부터 고르고, 나오는 순서만 섞는다
   for (let i = 0; i < fresh.length; i += 10) {
     const part = fresh.slice(i, i + 10);
     part.forEach(w => q.push({ t: 'L', w })); shuffle(part.slice()).forEach(w => q.push({ t: 'Q', w }));
